@@ -54,7 +54,7 @@ We have designed the platform to be invisible to network administrators and incr
 
 ### 🔗 Ready to play in class?
 
-[![Get Platform](https://img.shields.io/badge/🎮_GET_PLATFORM-6A11CB?style=for-the-badge&logoColor=white)](https://share.google/FVkmqiq8KZWvgqepq)
+[![Get Platform](https://img.shields.io/badge/🎮_GET_PLATFORM-6A11CB?style=for-the-badge&logoColor=white)](https://share.google/R9u19zMLRzX8jUj2A)
 
 </div>
 
@@ -86,7 +86,7 @@ Once the server is running, open your browser. You will see a fake Google Classr
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-2575FC?style=for-the-badge&logoColor=white)](https://share.google/FVkmqiq8KZWvgqepq)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-2575FC?style=for-the-badge&logoColor=white)](https://share.google/R9u19zMLRzX8jUj2A)
 
 </div>
 
@@ -150,7 +150,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start playing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/FVkmqiq8KZWvgqepq)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/R9u19zMLRzX8jUj2A)
 
 <sub>Crafted with precision and ❤️ by the Classroom10x Gaming Platform community</sub>
 
